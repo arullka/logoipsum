@@ -1,0 +1,390 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+:root {
+    --orange: #FF7143;
+    --grey: #696871;
+    --violet: #5454D4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 80px;
+    letter-spacing: -2.5px;
+    line-height: 77px;
+}
+
+h2 {
+    font-weight: 700;
+    font-size: 60px;
+    letter-spacing: -1.88px;
+    line-height: 70px;
+}
+
+h3 {
+    font-weight: 700;
+    font-size: 50px;
+    letter-spacing: -1.56px;
+    line-height: 57px;
+}
+
+h4 {
+    font-weight: 700;
+    font-size: 24px;
+    letter-spacing: -0.75px;
+    line-height: 36px;
+}
+
+p {
+    font-family: 'Mulish', sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    letter-spacing: -0.63px;
+    line-height: 30px;
+    color: var(--grey);
+}
+
+span {
+    font-weight: 700;
+    font-size: 28px;
+    letter-spacing: -1.03px;
+    line-height: 56px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    scroll-behavior: smooth;
+}
+
+.container {
+    width: 1069px;
+    /* background-color: aqua; */
+}
+
+
+/* HEADER */
+.header {
+    padding-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.header__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav {
+    display: flex;
+    gap: 49px;
+    color: var(--grey);
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: -0.47px;
+}
+
+.nav-link {
+    border-bottom: 2px solid transparent;
+    padding-bottom: 10px;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.nav-link:hover {
+    color: black;
+    border-color: var(--violet);
+}
+
+.header__btn, .hero__btn {
+    display: inline-block;
+    background-color: var(--orange);
+    padding: 19px 59px;
+    border-radius: 10px;
+    color: white;
+    font-size: 17px;
+    letter-spacing: -0.53px;
+    transition: 0.3s ease;
+    font-weight: 700;
+}
+
+.header__btn:hover, .hero__btn:hover {
+    opacity: 0.8;
+}
+
+
+/* SECTION HERO */
+.hero {
+    padding-block: 100px;
+    display: flex;
+    justify-content: center;
+}
+
+.hero__content {
+    position: relative;
+    padding-top: 92px;
+}
+
+.hero__text {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.hero__text-btns {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    max-width: 423px;
+}
+
+.hero__image {
+    position: absolute;
+    top: 0;
+    right: -75px;
+}
+
+.hero__btns {
+    display: flex;
+    gap: 40px;
+}
+
+.hero__btn {
+    background-color: var(--violet);
+}
+
+.hero__scroll {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    border: 1px solid #e7e7e7;
+    border-radius: 50px;
+}
+
+
+/* SECTION COMPANIES */
+.companies {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 150px;
+}
+
+.companies__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* SECTION FEATURES  */
+.features {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 69px;
+}
+
+.features__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.features__text {
+    width: 459px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.features__link {
+    color: var(--violet);
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: -0.53px;
+}
+
+
+/* SECTION ICONS */
+
+.icons {
+    display: flex;
+    justify-content: center;
+    padding-block: 83px 150px;
+}
+
+/* .icons__content {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 74px;
+}
+
+.group__icon {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+}
+
+.icon-text {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+} */
+
+.icons__content {
+    display: flex;
+    gap: 74px;
+}
+
+.group__icon {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+}
+
+.icon-text {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.icon {
+    height: 97px;
+}
+
+.group__icon p {
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: -0.5px;
+}
+
+
+/* SECTION PLANS */
+
+.plans {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 158px;
+}
+
+.plans__content {
+    display: flex;
+    flex-direction: column;
+    gap: 98px;
+    /* align-items: center; */
+}
+
+.plans__text-btns {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.plans__btns {
+    display: flex;
+    border-block: 5px solid #f7f7fb;
+    border-inline: 6px solid #f7f7fb;
+    border-radius: 10px;
+}
+
+.plans__btn {
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: -0.5px;
+    border: none;
+    background-color: #f7f7fb;
+    padding: 17px 56px;
+    cursor: pointer;
+}
+
+.plans__btn:hover {
+    background-color: var(--violet);
+    color: white;
+}
+
+.plans__btn.right:hover {
+    border-radius: 0 10px 10px 0;
+}
+
+.plans__btn.left:hover {
+    border-radius: 10px 0 0 10px;
+}
+
+.plans__info {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
+.plan__card {
+    display: flex;
+    flex-direction: column;
+    background-color: #F8F8F8;
+    border-radius: 10px;
+    text-align: center;
+    padding: 34px 24px 27px;
+    width: 100%;
+}
+
+.card__btn {
+    background-color: white;
+    color: var(--violet);
+    padding: 19px 42px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 17px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.plan__price {
+    padding-block: 22px 28px;
+    line-height: 56px;
+    letter-spacing: -1.03px;
+}
+
+.plan__features {
+    line-height: 50px;
+    margin-bottom: 36px;
+    font-size: 17px;
+}
+
+.plan__name {
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: -0.56px;
+    line-height: 28px;
+}
+
+.plan__card:hover {
+    .card__btn {
+        background-color: #9F3919;
+        color: white;
+    }
+    p {
+        color: white;
+    }
+    .plan__name {
+        color: rgba(255, 255, 255, 0.7);
+    }
+    background-color: var(--orange);
+    color: white;
+    width: 110%;
+}
